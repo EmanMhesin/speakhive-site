@@ -1,5 +1,131 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>Speakhive</title>
-<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>var l=(navigator.languages&&navigator.languages[0]||navigator.language||'').toLowerCase();location.replace((/^(sv|nb|nn|no|da)/.test(l)?'sv':'ru')+'/'+location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0; url=ru/"></noscript></head>
-<body style="font-family:sans-serif;text-align:center;padding:40px"><a href="ru/">Русский</a> · <a href="sv/">Svenska</a></body></html>
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<script>(function(){var c;try{c=localStorage.getItem('sh_lang')}catch(e){}
+if(!c){var L=(navigator.languages||[navigator.language||'']).join(',').toLowerCase();
+if(/(^|,)(ru|kk|uk|be|ky|uz|tg|az|hy|ka)/.test(L))c='ru';else if(/(^|,)(sv|nb|nn|no|da|fi)/.test(L))c='sv';
+else{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+if(/Stockholm|Oslo|Copenhagen|Helsinki/.test(z))c='sv';
+else if(/Almaty|Qostanay|Aqtobe|Aqtau|Atyrau|Oral|Qyzylorda|Istanbul|Moscow|Minsk|Kiev|Kyiv|Tashkent|Samarkand|Bishkek|Dushanbe|Baku|Yerevan|Tbilisi|Yekaterinburg|Novosibirsk|Omsk|Krasnoyarsk|Irkutsk|Kaliningrad|Samara|Volgograd|Simferopol|Chisinau/.test(z))c='ru';}}
+if(c==='ru')location.replace('ru/'+location.hash);})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speakhive — engelska och arabiska för barn online, i små grupper</title>
+<meta name="description" content="Engelska och arabiska för barn från 6 år: lektioner med en riktig lärare i små grupper, interaktiva läxor, teman med mening och riktiga CEFR-nivåer. Gratis nivåtest.">
+<meta property="og:title" content="Speakhive — engelska och arabiska för barn online, i små grupper">
+<meta property="og:description" content="Engelska och arabiska för barn från 6 år: lektioner med en riktig lärare i små grupper, interaktiva läxor, teman med mening och riktiga CEFR-nivåer. Gratis nivåtest.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="ru" href="https://speakhive.se/ru/">
+<link rel="alternate" hreflang="sv" href="https://speakhive.se/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fredoka@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-naskh-arabic@5/700.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bee" viewBox="0 0 64 52">
+ <g class="wings"><ellipse cx="26" cy="14" rx="11" ry="14" fill="#fff" fill-opacity=".9" stroke="#C9D8E8" stroke-width="1.5"/><ellipse cx="38" cy="16" rx="9" ry="12" fill="#fff" fill-opacity=".85" stroke="#C9D8E8" stroke-width="1.5"/></g>
+ <ellipse cx="32" cy="33" rx="19" ry="14" fill="#F5CF6B"/>
+ <path d="M24 20.5c3 6 3 19 0 25M33 19.3c3 7 3 20 0 27.4M42 21.5c2.5 6 2.5 17 0 23" stroke="#3A3027" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+ <path d="M13 33l-7 2 7 2z" fill="#3A3027"/>
+ <circle cx="47.5" cy="30" r="2.4" fill="#3A3027"/>
+ <path d="M49 21c2-5 5-7 8-7M45 20c0-5 2-8 4-10" stroke="#3A3027" stroke-width="2" fill="none" stroke-linecap="round"/>
+</symbol></defs></svg>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21z" fill="#F5CF6B"/><path d="M15 17h18a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-9l-6 5v-5h-3a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="19" cy="24" r="1.8" fill="#9A6514"/><circle cx="24" cy="24" r="1.8" fill="#9A6514"/><circle cx="29" cy="24" r="1.8" fill="#9A6514"/></svg><span>Speak<b>hive</b></span></a>
+ <nav class="menu"><a href="#approach">Vårt sätt</a><a href="#lesson">Lektionen</a><a href="#levels">Nivåer</a><a href="#faq">Frågor</a></nav>
+ <div class="right"><a class="lang" href="ru/" lang="ru"><span aria-hidden="true">🌐</span> Русский</a><a class="btn small" href="https://wa.me/46700277772?text=Assalamu%20alaikum%21%20Jag%20vill%20veta%20mer%20om%20Speakhives%20lektioner%20%F0%9F%90%9D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg><span>Skriv till oss</span></a></div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+ <div class="hero-text">
+  <p class="eyebrow">Onlineskola i engelska och arabiska</p>
+  <h1><span class="lw en">Engelska<i aria-hidden="true">ABC</i></span> och <span class="lw ar">arabiska<i aria-hidden="true">أ ب ت</i></span><br><em>som barnen faktiskt älskar</em></h1>
+  <p class="lead">Lektioner med en riktig lärare i små grupper, interaktiva läxor på vår portal och teman med mening: forskare från den islamiska världen, rymden, teknik och naturen.</p>
+  <div class="chips"><span class="chip">👧 För barn från 6 år</span><span class="chip">🪜 Alla nivåer: från nybörjare till avancerad</span></div>
+  <div class="ctas"><a class="btn big" href="https://wa.me/46700277772?text=Assalamu%20alaikum%21%20Jag%20vill%20boka%20ett%20gratis%20niv%C3%A5test%20hos%20Speakhive%20%F0%9F%90%9D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Gratis nivåtest</a><a class="btn ghost big" href="https://wa.me/46700277772?text=Assalamu%20alaikum%21%20Vad%20kostar%20lektionerna%20hos%20Speakhive%3F%20%F0%9F%90%9D" target="_blank" rel="noopener">Fråga om priset</a></div>
+ </div>
+ <div class="comb" aria-hidden="true">
+  <div class="hx c"><div class="greet"><span class="g">Hello!</span><span class="g ar">سَلَام</span><span class="g">Hej!</span><span class="g">Привет!</span></div></div>
+  <div class="hx h1"><span>🔭</span></div><div class="hx h2"><span>🧪</span></div><div class="hx h3"><span>🤖</span></div>
+  <div class="hx h4"><span>🌿</span></div><div class="hx h5"><span>🌍</span></div><div class="hx h6"><span>⚙️</span></div>
+  <svg class="bee b1" aria-hidden="true"><use href="#bee"/></svg><svg class="bee b2" aria-hidden="true"><use href="#bee"/></svg><svg class="bee b3" aria-hidden="true"><use href="#bee"/></svg>
+ </div>
+</div></section>
+
+<ul class="strip wrap"><li><button type="button" class="tip">En riktig lärare<span class="tt" role="tooltip">Läraren leder lektionen live: förklarar, lyssnar på alla och hjälper direkt när något blir fel.</span></button></li><li><button type="button" class="tip">Små grupper<span class="tt" role="tooltip">4–6 barn i gruppen, aldrig fler. Alla hinner prata.</span></button></li><li><button type="button" class="tip">Halalt innehåll<span class="tt" role="tooltip">Teman, bilder och uppgifter väljs med omsorg: inget som en muslimsk familj inte vill visa sitt barn.</span></button></li><li><button type="button" class="tip">Teman med mening<span class="tt" role="tooltip">Forskare från den islamiska världen, rymden, teknik och naturen: barnet lär sig om världen medan det lär sig språket.</span></button></li></ul>
+
+<section id="approach" class="sec"><div class="wrap">
+ <h2 class="rv">Ett helt annat sätt</h2><p class="sub rv">Ingen tid går till spillo – och ändå är det roligt.</p>
+ <div class="appr"><div class="ap head"><p class="old">Så är det ofta</p><span></span><p class="new">Så gör vi 🐝</p></div><div class="ap rv"><p class="old">Texter om ingenting: «drottningen dricker te med mjölk»</p><span class="arr">→</span><p class="new">Berättelser om forskare, uppfinningar, rymden och naturen</p></div><div class="ap rv"><p class="old">Grammatik i lösa bitar</p><span class="arr">→</span><p class="new">Steg för steg, med repetition i spiral</p></div><div class="ap rv"><p class="old">I en stor klass sitter barnet tyst</p><span class="arr">→</span><p class="new">I en grupp på 4–6 barn pratar alla</p></div><div class="ap rv"><p class="old">Läxan är ett tråkigt häfte</p><span class="arr">→</span><p class="new">Interaktiva läxor med poäng och feedback från läraren</p></div></div>
+</div></section>
+
+<section class="sec topics-sec soft"><div class="wrap">
+ <h2 class="rv">Teman som barnen inte kan släppa</h2>
+ <div class="topics rv"><button type="button" class="tp tip" style="--d:0"><span class="em">🔭</span> Rymden<span class="tt" role="tooltip">Varför månen ändrar form och hur raketer flyger</span></button><button type="button" class="tp tip" style="--d:1"><span class="em">🧪</span> Forskare från den islamiska världen<span class="tt" role="tooltip">al-Jazari, Ibn Sina, al-Khwarizmi</span></button><button type="button" class="tp tip" style="--d:2"><span class="em">🤖</span> Teknik<span class="tt" role="tooltip">Robotar, uppfinningar och hur internet fungerar</span></button><button type="button" class="tp tip" style="--d:3"><span class="em">🌿</span> Naturen<span class="tt" role="tooltip">Öknar, hav och djur från olika länder</span></button><button type="button" class="tp tip" style="--d:4"><span class="em">⚙️</span> Uppfinnare<span class="tt" role="tooltip">Vem uppfann klockan, kameran och flygplanet?</span></button><button type="button" class="tp tip" style="--d:5"><span class="em">🌍</span> Världens länder<span class="tt" role="tooltip">Japan, Marocko, Malaysia, Senegal…</span></button><button type="button" class="tp tip" style="--d:6"><span class="em">💚</span> Hälsa<span class="tt" role="tooltip">Sömn, mat och idrott – vetenskapligt och roligt</span></button><button type="button" class="tp tip" style="--d:7"><span class="em">🐪</span> Resor<span class="tt" role="tooltip">I Ibn Battutas fotspår</span></button><button type="button" class="tp tip" style="--d:8"><span class="em">📚</span> Berättelser<span class="tt" role="tooltip">Berättelser och serier på barnets nivå</span></button></div>
+</div></section>
+
+<section id="lesson" class="sec"><div class="wrap">
+ <h2 class="rv">Så här ser vår lektion ut</h2><p class="sub rv">Det här är riktiga skärmar från våra lektioner: läraren visar dem för barnen, och barnen svarar, läser, övar och pratar. Till vänster engelska, till höger arabiska.</p>
+ <div class="live"><div class="lv rv"><p class="lv-tag">🇬🇧 Engelska · B1 · Enhet 1 · Lektion 2</p><h3>Klockan som gick på vatten: al-Jazari</h3>
+      <div class="lap"><div class="bar"><i></i><i></i><i></i><span>Speakhive · live</span></div><div class="slides" data-n="6"><figure class="slide on"><img src="img/le-sv-0.webp" alt="Uppvärmning: vi pratar om korten" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/le-sv-1.webp" alt="Nya ord: kort och tävling" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/le-sv-2.webp" alt="Vi läser: hur elefantklockan fungerar" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/le-sv-3.webp" alt="Grammatik: regeln ur texten" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/le-sv-4.webp" alt="Vi bygger en mening" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/le-sv-5.webp" alt="Vi pratar: rollspel på museet" loading="lazy" width="1000" height="620"></figure></div><div class="prog"><i></i></div></div>
+      <ol class="caps"><li class=on><span class="n">1</span>Uppvärmning: vi pratar om korten</li><li><span class="n">2</span>Nya ord: kort och tävling</li><li><span class="n">3</span>Vi läser: hur elefantklockan fungerar</li><li><span class="n">4</span>Grammatik: regeln ur texten</li><li><span class="n">5</span>Vi bygger en mening</li><li><span class="n">6</span>Vi pratar: rollspel på museet</li></ol></div><div class="lv rv"><p class="lv-tag">ع Arabiska · Alif · Enhet 1 · Lektion 2</p><h3>Bokstaven ب</h3>
+      <div class="lap"><div class="bar"><i></i><i></i><i></i><span>Speakhive · live</span></div><div class="slides" data-n="6"><figure class="slide on"><img src="img/la-sv-0.webp" alt="Ny bokstav: ب" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/la-sv-1.webp" alt="Stavelser: ba · bi · bu" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/la-sv-2.webp" alt="Hitta bokstaven" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/la-sv-3.webp" alt="Vi läser i tur och ordning" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/la-sv-4.webp" alt="Bygg ordet" loading="lazy" width="1000" height="620"></figure><figure class="slide"><img src="img/la-sv-5.webp" alt="Vi skriver: spåra bokstaven" loading="lazy" width="1000" height="620"></figure></div><div class="prog"><i></i></div></div>
+      <ol class="caps"><li class=on><span class="n">1</span>Ny bokstav: ب</li><li><span class="n">2</span>Stavelser: ba · bi · bu</li><li><span class="n">3</span>Hitta bokstaven</li><li><span class="n">4</span>Vi läser i tur och ordning</li><li><span class="n">5</span>Bygg ordet</li><li><span class="n">6</span>Vi skriver: spåra bokstaven</li></ol></div></div>
+</div></section>
+
+<section class="sec soft"><div class="wrap">
+ <h2 class="rv">Så är en lektion uppbyggd</h2><p class="sub rv">Varje lektion är en hel runda: ord, text, grammatik och samtal. Håll muspekaren över en cell så visar vi det med lektionen om al-Jazaris klocka (engelska, B1). Tjugo sådana lektioner bildar en enhet, och enheten avslutas med ett test.</p>
+ <div class="phases"><button type="button" class="ph p0 rv tip" style="--d:0"><b>Steg 1</b><span>Uppvärmning</span><small>Frågor och repetition</small><span class="tt" role="tooltip">«How do you know what time it is?» – vi minns förra lektionen och kommer in i temat</span></button><button type="button" class="ph p1 rv tip" style="--d:1"><b>Steg 2</b><span>Ord</span><small>Nya ord</small><span class="tt" role="tooltip">float, sink, tank, mechanism, accurate… – 10 nya ord med kort och exempel</span></button><button type="button" class="ph p2 rv tip" style="--d:2"><b>Steg 3</b><span>Vi läser</span><small>Text om temat</small><span class="tt" role="tooltip">«How the Elephant Clock Works» – vi läser texten och svarar på frågor</span></button><button type="button" class="ph p3 rv tip" style="--d:3"><b>Steg 4</b><span>Grammatik</span><small>Regeln ur texten</small><span class="tt" role="tooltip">Vi hittar regeln i texten: present simple för fakta – «The bowl floats», «Water fills the bowl»</span></button><button type="button" class="ph p4 rv tip" style="--d:4"><b>Steg 5</b><span>Vi pratar</span><small>Dialoger, roller</small><span class="tt" role="tooltip">Rollspel på museet: ett barn är guide, de andra är besökare</span></button><button type="button" class="ph p5 rv tip" style="--d:5"><b>Steg 6</b><span>Vi befäster</span><small>Övning och läxa</small><span class="tt" role="tooltip">Vi bygger meningar, övar allt nytt i lag – och får en interaktiv läxa på portalen</span></button></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <h2 class="rv">Så här ser läxan ut</h2><p class="sub rv">Det här är en riktig sida från vår portal. Barnet loggar in med sin kod, gör uppgifterna och trycker «Skicka». Läraren rättar och skriver en kommentar. Varje läxa tar upp gamla ord igen, så de sitter kvar.</p>
+ <div class="phones">
+  <figure class="phone2 rv"><div class="scr"><img src="img/hw-sv-en.webp" alt="Engelska" loading="lazy"></div><figcaption>🇬🇧 Engelska</figcaption></figure>
+  <figure class="phone2 rv"><div class="scr"><img src="img/hw-sv-ar.webp" alt="Arabiska" loading="lazy"></div><figcaption>ع Arabiska</figcaption></figure>
+ </div>
+</div></section>
+
+
+<section id="levels" class="sec soft"><div class="wrap">
+ <h2 class="rv">Riktiga nivåer – inte «klar med boken»</h2><p class="sub rv">Vi följer CEFR, den internationella skalan för språkkunskaper som används i Europa och i hela världen. Barnet har inte bara «gjort klart boken» – det når en nivå och kan det som nivån kräver.</p>
+ <div class="courses">
+  <article class="course en rv"><div class="ctop"><span class="badge">EN</span><span class="tag">Speakhive English</span></div><h3>Engelska</h3><p class="meta">från 6 år · alla nivåer</p><div class="ladder"><button type="button" class="st s0 tip">Starter<span class="tt" role="tooltip"><b>Starter</b><br>För de yngre skolbarnen. Ljud och bokstäver, de första orden och fraserna, läsa stavelser – på ett lekfullt sätt.</span></button><button type="button" class="st s1 tip">A1<span class="tt" role="tooltip"><b>A1 · CEFR</b><br>Presentera sig, berätta om familjen, hemmet och sin dag. Förstå en kort text och skriva några meningar.</span></button><button type="button" class="st s2 tip">A2<span class="tt" role="tooltip"><b>A2 · CEFR</b><br>Berätta vad som hände i går och vad som händer i morgon. Förstå en kort berättelse, skriva ett brev, klara sig i affären och på resa.</span></button><button type="button" class="st s3 tip">B1<span class="tt" role="tooltip"><b>B1 · CEFR</b><br>Återberätta det man läst och förklara sin åsikt. Förstå en artikel för ungdomar och skriva en kort uppsats.</span></button><button type="button" class="st s4 tip">B2<span class="tt" role="tooltip"><b>B2 · CEFR</b><br>Diskutera kända ämnen fritt, förstå filmer och artiklar, skriva argumenterande texter.</span></button><button type="button" class="st s5 tip">C1<span class="tt" role="tooltip"><b>C1 · CEFR</b><br>Tala flytande och exakt, förstå svåra texter, skriva längre arbeten. För tonåringar.</span></button><button type="button" class="st s6 tip">C2<span class="tt" role="tooltip"><b>C2 · CEFR</b><br>Nästan som en modersmålstalare: förstå allt man hör och läser och uttrycka sig nyanserat.</span></button></div><p>Grammatik steg för steg, läsning, hörförståelse, skrivande och samtal. För de yngre skolbarnen finns en lekfull start med ljud och bokstäver.</p></article>
+  <article class="course ar rv"><div class="ctop"><span class="badge ar">ع</span><span class="tag">Speakhive Arabic</span></div><h3>Arabiska</h3><p class="meta">från 6 år · alla nivåer</p><div class="ladder"><button type="button" class="st s0 tip">Alif<span class="tt" role="tooltip"><b>Alif</b><br>Alla 28 bokstäverna och vokaltecknen. Läser vokaliserad text, skriver ord efter diktamen, säger de första fraserna.</span></button><button type="button" class="st s1 tip">A1<span class="tt" role="tooltip"><b>A1 · CEFR</b><br>Presentera sig, berätta om familjen, hemmet och skolan. Förstå en kort vokaliserad text, skriva 5–6 meningar. Den första grammatiken: substantiv, verb, partikel.</span></button><button type="button" class="st s2 tip">A2<span class="tt" role="tooltip"><b>A2 · CEFR</b><br>Berätta om det förflutna och framtiden, prata i affären och hos läkaren. Förstå en kort berättelse. Vokaltecknen finns inte längre överallt.</span></button><button type="button" class="st s3 tip">B1<span class="tt" role="tooltip"><b>B1 · CEFR</b><br>Återberätta det man läst och säga sin åsikt. Förstå en artikel utan vokaltecken, skriva en kort uppsats.</span></button><button type="button" class="st s4 tip">B2<span class="tt" role="tooltip"><b>B2 · CEFR</b><br>Tala fritt om kända ämnen, förstå nyheter och ungdomsböcker, skriva med argument.</span></button><button type="button" class="st s5 tip">C1<span class="tt" role="tooltip"><b>C1 · CEFR</b><br>Läsa litteratur och facktexter flytande, uttrycka sig exakt i tal och skrift.</span></button><button type="button" class="st s6 tip">C2<span class="tt" role="tooltip"><b>C2 · CEFR</b><br>Fusha på samma nivå som en utbildad modersmålstalare.</span></button></div><p>Standardarabiska (fusha): från första bokstaven till läsning, grammatik och samtal. Samma skala – CEFR. Grammatiken bygger på beprövade läroböcker (Medinakursen, an-Nahw al-Wadih), men texterna och spelen är våra egna.</p></article>
+ </div>
+ <p class="lad-note rv">Håll muspekaren över ett steg så berättar vi vad barnet kan på den nivån.<br><small>A1–A2 nybörjare · B1–B2 mellannivå · C1–C2 avancerad</small></p>
+</div></section>
+
+
+<section id="how" class="sec"><div class="wrap">
+ <h2 class="rv">Så kommer ni igång</h2>
+ <ol class="steps"><li class="rv"><span class="n">1</span><h3>Skriv till oss</h3><p>På WhatsApp eller mejl. Berätta hur gammalt barnet är och vilket språk det gäller.</p></li><li class="rv"><span class="n">2</span><h3>Nivåtest</h3><p>Gratis, 30–40 minuter, interaktivt. Ingen stress och inga betyg.</p></li><li class="rv"><span class="n">3</span><h3>Vi hittar en grupp</h3><p>Efter nivå, ålder och tid som passar. Ni får en kod till portalen.</p></li><li class="rv"><span class="n">4</span><h3>Vi sätter igång!</h3><p>En lektion i veckan och interaktiva läxor mellan lektionerna.</p></li></ol>
+</div></section>
+
+
+<section id="faq" class="sec soft"><div class="wrap narrow">
+ <h2 class="rv">Vanliga frågor</h2>
+ <div class="faq"><details><summary>Vad kostar lektionerna?</summary><p>Priset beror på land. Skriv till oss på WhatsApp så svarar vi direkt.</p></details><details><summary>Från vilken ålder?</summary><p>Från 6 år. De yngre skolbarnen börjar med en lekfull start, de äldre går direkt till sin nivå.</p></details><details><summary>Hur går lektionerna till?</summary><p>Online, live, med en lärare i en liten grupp, en gång i veckan. Mellan lektionerna gör barnet interaktiva läxor på vår portal.</p></details><details><summary>Mitt barn kan inget av språket. Går det bra?</summary><p>Absolut. Engelska börjar vi från noll, arabiska från första bokstaven.</p></details><details><summary>Vad är CEFR?</summary><p>En internationell skala för språkkunskaper: A1 och A2 är nybörjarnivåer, B1 och B2 mellannivåer, C1 och C2 avancerade.</p></details><details><summary>Vad betyder «halalt innehåll»?</summary><p>Teman, bilder och uppgifter är valda så att de inte innehåller något som en muslimsk familj inte vill visa sitt barn.</p></details><details><summary>Hur vet vi vilken nivå barnet har?</summary><p>Vi gör ett gratis interaktivt nivåtest och föreslår sedan en grupp.</p></details></div>
+</div></section>
+
+<section class="sec end"><div class="wrap narrow">
+ <svg class="bee b4" aria-hidden="true"><use href="#bee"/></svg>
+ <h2>Boka ett gratis nivåtest</h2><p class="sub">Skriv till oss så hittar vi en tid som passar.</p>
+ <div class="ctas center"><a class="btn big" href="https://wa.me/46700277772?text=Assalamu%20alaikum%21%20Jag%20vill%20boka%20ett%20gratis%20niv%C3%A5test%20hos%20Speakhive%20%F0%9F%90%9D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>Skriv på WhatsApp</a><a class="btn ghost big" href="mailto:hello@speakhive.se">✉️ hello@speakhive.se</a></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21z" fill="#F5CF6B"/><path d="M15 17h18a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-9l-6 5v-5h-3a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z" fill="#fff"/><circle cx="19" cy="24" r="1.8" fill="#9A6514"/><circle cx="24" cy="24" r="1.8" fill="#9A6514"/><circle cx="29" cy="24" r="1.8" fill="#9A6514"/></svg><span>Speak<b>hive</b></span></a>
+ <p>Onlineskola i engelska och arabiska för barn</p>
+ <p class="small">© 2026 Speakhive. Alla rättigheter förbehållna.</p>
+</div></footer>
+<script src="site.js"></script>
+</body></html>

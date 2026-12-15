@@ -80,3 +80,5 @@
   });
   document.addEventListener('click', function () { document.querySelectorAll('.tip.open').forEach(function (x) { x.classList.remove('open'); }); });
 })();
+
+document.querySelectorAll('a.lang').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('sh_lang',a.getAttribute('lang'))}catch(e){}})});

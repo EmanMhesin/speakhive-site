@@ -27,7 +27,7 @@ svg{display:block}
 .menu a{color:var(--fg);text-decoration:none;font-weight:700;font-size:15px}
 .menu a:hover{color:var(--brand)}
 .right{display:flex;align-items:center;gap:10px}
-.lang{font-weight:800;font-size:14px;text-decoration:none;color:var(--fg);border:2px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--surface)}
+.lang{font-weight:800;font-size:14px;text-decoration:none;color:var(--fg);border:2px solid var(--line);border-radius:999px;padding:6px 12px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;background:var(--surface)}
 .lang:hover{border-color:var(--honey)}
 
 /* buttons */
@@ -454,3 +454,4 @@ html:not(.js) .slide:first-child{opacity:1}
 .bub.voice .play{font-size:20px;line-height:1}
 .bub.voice .wave{flex:1;height:22px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.85) 0 3px,transparent 3px 6px);-webkit-mask:linear-gradient(90deg,#000 0 100%);mask:radial-gradient(ellipse 100% 60% at 50% 50%,#000 60%,rgba(0,0,0,.35) 61%)}
 .bub.voice .dur{position:absolute;left:44px;bottom:4px;font-size:11px;color:rgba(255,255,255,.75)}
+@media(max-width:430px){.top .wrap{gap:8px}.lang{padding:5px 9px;font-size:13px;gap:3px}.right{gap:6px}.brand{font-size:20px;gap:6px}.brand svg{width:32px;height:32px}}
