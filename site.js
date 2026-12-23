@@ -75,7 +75,18 @@
       ev.stopPropagation();
       var was = b.classList.contains('open');
       document.querySelectorAll('.tip.open').forEach(function (x) { x.classList.remove('open'); });
-      if (!was) b.classList.add('open');
+      if (!was) {
+        b.classList.add('open');
+        // keep the hint inside the screen on a phone
+        var tt = b.querySelector('.tt');
+        if (tt) {
+          tt.style.translate = 'none';
+          var r = tt.getBoundingClientRect(), w = document.documentElement.clientWidth, dx = 0;
+          if (r.right > w - 8) dx = w - 8 - r.right;
+          if (r.left + dx < 8) dx = 8 - r.left;
+          tt.style.translate = dx + 'px 0';
+        }
+      }
     });
   });
   document.addEventListener('click', function () { document.querySelectorAll('.tip.open').forEach(function (x) { x.classList.remove('open'); }); });
