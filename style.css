@@ -460,3 +460,6 @@ html:not(.js) .slide:first-child{opacity:1}
 /* hidden hints and flying bees must not make the page wider than the screen (that made scrolling jump) */
 @supports (overflow:clip){html{overflow-x:hidden}body{overflow-x:clip}}
 @media (max-width:980px){.ncol:nth-child(3){width:100%}}
+/* the logo: the same lettering as in the portal and the videos */
+@font-face{font-family:"Speakhive Logo";src:url(img/fredoka-600.woff2) format("woff2");font-weight:600;font-display:swap}
+.brand span{font-family:"Speakhive Logo",sans-serif;font-weight:600;letter-spacing:0}
