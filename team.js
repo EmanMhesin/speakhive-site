@@ -23,5 +23,8 @@
   }
   f.addEventListener('input', draw); f.addEventListener('submit', function (e) { e.preventDefault(); });
   go.addEventListener('click', function (e) { tried = true; draw(); var b = check(); if (!b) return; e.preventDefault(); b.scrollIntoView({ block: 'center' }); var i = b.querySelector('input,textarea'); if (i) i.focus({ preventScroll: true }); });
+  // coming from a vacancy card: the language is already chosen
+  var l = { en: 'lang-0', ar: 'lang-1' }[new URLSearchParams(location.search).get('l')];
+  if (l && !f.querySelector('[name=lang]:checked')) document.getElementById(l).checked = true;
   draw();
 })();

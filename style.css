@@ -719,3 +719,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .foot .t-link{color:var(--honey);font-weight:800;display:inline-block;padding:10px 0}
 @media (max-width:900px){.t-hero .wrap,.t-form>.wrap,.t-give .wrap{grid-template-columns:1fr;gap:28px}.t-msg{position:static}#msg{max-height:none}.t-steps{grid-template-columns:1fr 1fr}.t-hero{padding-top:26px}}
 @media (max-width:560px){.two,.t-steps{grid-template-columns:1fr}.t-steps{gap:22px}.t-steps li{display:grid;grid-template-columns:56px 1fr;column-gap:18px}.t-steps i{width:56px;height:62px;font-size:22px;grid-row:1/3}.t-steps p{margin:2px 0 0}.pick span{padding:8px 15px}}
+/* list of vacancies (/jobb/, /ru/vakansii/) */
+.v-page{padding:54px 0 80px;min-height:62vh}.v-page h1{font:900 clamp(34px,4.6vw,56px)/1.08 var(--head);letter-spacing:-.035em}
+.v-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:36px 0 30px}
+.v-card{display:grid;grid-template-columns:auto 1fr;gap:0 22px;align-items:start;padding:28px;border-radius:var(--r);background:var(--c);color:var(--fg);text-decoration:none;box-shadow:0 5px 0 rgba(46,31,20,.14);transition:translate .15s,box-shadow .15s}
+.v-card:hover{translate:0 -4px;box-shadow:0 9px 0 rgba(46,31,20,.14)}.v-card:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.v-card i{grid-row:1/4;display:grid;place-items:center;width:84px;height:94px;background:#fff;clip-path:var(--hex);font:900 32px/1 var(--head)}.v-card i[lang=ar]{font:700 44px/1 'Noto Naskh Arabic',serif;padding-bottom:12px}
+.v-card h2{font:800 25px/1.2 var(--head);letter-spacing:-.02em;margin:4px 0 6px}.v-card p{margin:0;line-height:1.45}.v-card b{margin-top:14px;color:#07584F;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.v-note{color:var(--muted);margin:0}
+@media (max-width:900px){.v-list{grid-template-columns:1fr;gap:18px}}
+@media (max-width:560px){.v-page{padding-top:30px}.v-card{padding:22px 20px;gap:0 16px}.v-card i{width:62px;height:70px;font-size:24px}.v-card i[lang=ar]{font-size:32px}.v-card h2{font-size:21px}}
