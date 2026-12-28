@@ -4,9 +4,9 @@
   function val(b) {
     var t = [].map.call(b.querySelectorAll('input:checked'), function (i) { return i.value; }).join(', ');
     var w = [].map.call(b.querySelectorAll('input[type=text],textarea'), function (i) { return i.value.trim(); }).filter(Boolean).join(', ');
-    return [t, w].filter(Boolean).join('. ');
+    return [t, w].filter(Boolean).join(b.dataset.need === 'any' ? ', ' : '. ');
   }
-  function lacks(b) { return b.dataset.need && !(b.querySelector('input[type=radio],input[type=checkbox]') ? b.querySelector('input:checked') : val(b)); }
+  function lacks(b) { return b.dataset.need && !(b.dataset.need !== 'any' && b.querySelector('input[type=radio],input[type=checkbox]') ? b.querySelector('input:checked') : val(b)); }
   var blocks = [].slice.call(f.querySelectorAll('[data-k]')), tried = false;
   function draw() {
     var lines = blocks.map(function (b) { return [b.dataset.k, val(b)]; }), full = f.dataset.hi + '\n\n' + lines.filter(function (l) { return l[1]; }).map(function (l) { return l[0] + ': ' + l[1]; }).join('\n');
