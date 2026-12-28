@@ -690,3 +690,32 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 @media (max-width:900px){.air{transform:scale(.74)}}
 @media (max-width:560px){.air{transform:scale(.59)}}
 .fcard h3{font-size:28px}
+
+/* ---- page for teachers (/team/): a form instead of a CV ---- */
+.t-hero{padding:44px 0 30px}.t-hero .wrap{display:grid;grid-template-columns:1fr 1.02fr;gap:40px;align-items:center}
+.t-hero h1{font:900 clamp(34px,4.6vw,56px)/1.08 var(--head);letter-spacing:-.035em}.t-hero img{width:100%;height:auto;display:block}
+.t-hero .chips{margin-top:22px}
+.t-form{padding:40px 0 70px}.t-form>.wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:start}
+#tf{display:grid;gap:34px}#tf fieldset{border:0;margin:0;padding:0;min-width:0}
+#tf legend,#tf .q{display:block;padding:0;margin:0 0 12px;font:800 20px/1.25 var(--head);letter-spacing:-.02em}
+#tf .h{margin:-6px 0 12px;color:var(--muted);font-size:16px;line-height:1.45}
+.pick{display:flex;flex-wrap:wrap;gap:10px}.pick label{position:relative;cursor:pointer}.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:grid;place-items:center;min-height:48px;min-width:56px;padding:8px 18px;background:#fff;border:2px solid #DCC9A2;border-radius:14px;font-weight:800;transition:background .15s,border-color .15s}
+.pick label:hover span{border-color:var(--honey)}.pick input:checked+span{background:var(--honey);border-color:var(--honey)}.pick input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.pick+.pick{margin-top:12px}
+#tf input[type=text],#tf textarea{width:100%;font:17px/1.45 Nunito,sans-serif;color:var(--fg);background:#fff;border:2px solid #DCC9A2;border-radius:14px;padding:12px 16px;min-height:52px;display:block}
+#tf textarea{min-height:104px;resize:vertical}#tf input[type=text]:focus,#tf textarea:focus{outline:3px solid var(--teal);outline-offset:1px;border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pick+input[type=text]{margin-top:12px}
+#tf .bad .q,#tf .bad legend{color:#B3261E}
+.t-msg{position:sticky;top:96px}.t-msg h2{font:800 20px/1.25 var(--head);margin:0 0 12px}
+#msg{background:#D9FDD3;border-radius:4px 18px 18px 18px;padding:16px 18px;font-size:16px;line-height:1.45;overflow-wrap:anywhere;max-height:46vh;overflow-y:auto}#msg p{margin:7px 0 0}#msg .no{opacity:.5}
+.t-msg .btn{width:100%;margin-top:16px;min-height:56px}#err{color:#B3261E;font-weight:800;margin:12px 0 0;font-size:16px}#err:empty{display:none}.t-msg small{display:block;margin-top:12px;color:var(--muted);font-size:15px}
+.t-steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.t-steps b{display:block;font:800 19px/1.25 var(--head);letter-spacing:-.02em}.t-steps p{margin:6px 0 0;color:var(--muted);line-height:1.45}
+.t-steps i{display:grid;place-items:center;width:66px;height:73px;margin-bottom:14px;font:900 26px var(--head);clip-path:var(--hex);background:var(--c)}
+.t-give{background:var(--mint);padding:54px 0}.t-give .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px}.t-give h2{margin:0 0 16px}
+.t-give ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.t-give li{padding-left:30px;position:relative;line-height:1.45}.t-give li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:17px;background:var(--teal);clip-path:var(--hex)}
+.t-give div+div li::before{background:var(--coral)}
+.foot .t-link{color:var(--honey);font-weight:800;display:inline-block;padding:10px 0}
+@media (max-width:900px){.t-hero .wrap,.t-form>.wrap,.t-give .wrap{grid-template-columns:1fr;gap:28px}.t-msg{position:static}#msg{max-height:none}.t-steps{grid-template-columns:1fr 1fr}.t-hero{padding-top:26px}}
+@media (max-width:560px){.two,.t-steps{grid-template-columns:1fr}.t-steps{gap:22px}.t-steps li{display:grid;grid-template-columns:56px 1fr;column-gap:18px}.t-steps i{width:56px;height:62px;font-size:22px;grid-row:1/3}.t-steps p{margin:2px 0 0}.pick span{padding:8px 15px}}
