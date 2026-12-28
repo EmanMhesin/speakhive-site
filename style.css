@@ -689,3 +689,4 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .b3{offset-path:path('M380 545C430 500 520 500 515 455S440 500 400 470S330 520 380 545')}
 @media (max-width:900px){.air{transform:scale(.74)}}
 @media (max-width:560px){.air{transform:scale(.59)}}
+.fcard h3{font-size:28px}
