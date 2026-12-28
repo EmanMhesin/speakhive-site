@@ -588,3 +588,74 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   .fmark{width:116px;height:auto}
 }
 @media (prefers-reduced-motion:reduce){.js .topics .tp{opacity:1;transform:none}}
+
+/* ---- v12: a frame or a shadow means "you can press me". What is only for reading lies straight on the paper ---- */
+.eyebrow{background:none;padding:0;font-size:17px}
+.chips{gap:8px 24px;margin-top:20px}
+.chip{background:none;border:0;border-radius:0;padding:0 0 0 24px;position:relative}
+.chip::before{content:"";position:absolute;left:0;top:.3em;width:14px;height:15px;background:var(--honey);clip-path:var(--hex)}
+
+.perks{gap:34px;margin-top:34px}
+.perks li,.tp:nth-child(n){background:none;box-shadow:none;border-radius:0;padding:0}
+.perks svg,.tp svg{box-sizing:border-box;clip-path:var(--hex);background:var(--c,var(--honey-soft))}
+.perks svg{width:92px;height:102px;padding:24px 20px;margin-bottom:14px}
+.tp svg{width:78px;height:87px;padding:20px 17px}
+.perks li:nth-child(2),.tp:nth-child(4n+2){--c:var(--mint)}.perks li:nth-child(3),.tp:nth-child(4n+3){--c:var(--sky)}.perks li:nth-child(4),.tp:nth-child(4n){--c:var(--peach)}.tp:nth-child(4n+1){--c:#FFE08A}
+.topics{gap:32px 34px}
+.tp:nth-child(n){gap:18px}
+
+/* the comparison is one sheet with lines, not eight buttons */
+.withhero .appr{gap:0}
+.ap{grid-template-columns:1fr 1.1fr;gap:0 34px;padding:16px 0;border-bottom:2px solid var(--line)}
+.ap:last-child{border-bottom:0}
+.ap .arr{display:none}
+.ap p,.ap .old,.ap .new{background:none;border-radius:0;padding:0 0 0 38px;position:relative}
+.ap .old{font-weight:400}
+.ap:not(.head) p::before{position:absolute;left:0;top:.05em;width:25px;height:28px;clip-path:var(--hex);display:grid;place-items:center;font:900 14px var(--head)}
+.ap .old::before{content:"–";background:#EDE3D0;color:#756654}
+.ap .new::before{content:"✓";background:#A6E0CD;color:#07584F}
+.ap.head{padding:0 0 10px}
+
+/* one lesson and "how to start": a path with stops */
+.round{gap:40px 30px}
+.step,.steps li{background:none;box-shadow:none;border-radius:0;padding:0;position:relative}
+.step i,.steps .n{position:relative;z-index:1;width:66px;height:73px;font:900 26px var(--head);background:var(--c,var(--honey))}
+.step i{margin-bottom:14px}
+.step.p0{--c:#FFE08A}.step.p1{--c:#A6E0CD}.step.p2{--c:#B4D9F0}.step.p3{--c:#FFB9A6}.step.p4{--c:#FFE08A}.step.p5{--c:#E9BFDB}
+.step::after,.steps li::after{content:"";position:absolute;top:35px;left:80px;right:-16px;border-top:3px dashed var(--honey)}
+.step:nth-child(3n)::after,.steps li:nth-child(2n)::after{display:none}
+.withhero .steps{gap:34px 30px}
+
+.course{box-shadow:none}
+.founder .fcard{background:none;box-shadow:none;padding:0}
+@media (max-width:900px){
+  .perks,.topics{gap:30px}
+  .step:nth-child(3n)::after{display:block}.step:nth-child(2n)::after{display:none}
+}
+@media (max-width:560px){
+  .chips{flex-direction:column}
+  .perks{gap:24px}
+  .perks li{padding:0;gap:18px;align-items:center}
+  .perks svg,.tp svg{width:70px;height:78px;padding:18px 15px;margin:0}
+  .topics{gap:20px}.tp:nth-child(n){padding:0;gap:18px}
+  .ap{gap:10px}
+  .ap .new{font-weight:800}
+  .round,.withhero .steps{gap:0}
+  .step{grid-template-columns:56px 1fr;column-gap:18px;padding:0 0 26px}
+  .steps li{padding:0 0 26px 74px}
+  .step i,.steps .n{width:56px;height:62px;font-size:22px;margin:0}
+  .steps .n{position:absolute;left:0;top:0}
+  .step:nth-child(n)::after,.steps li:nth-child(n)::after{display:block;top:62px;bottom:0;left:27px;right:auto;border-top:0;border-left:3px dashed var(--honey)}
+  .step:last-child::after,.steps li:last-child::after{display:none !important}
+  .step:last-child,.steps li:last-child{padding-bottom:0}
+}
+.ap.head p::before{display:none}
+.ap.head{align-items:end}
+/* the level steps really can be pressed, so they look like it */
+.st.tip{cursor:pointer;box-shadow:0 4px 0 rgba(46,31,20,.16);transition:translate .15s,box-shadow .15s}
+.js .course .st.tip{transition:transform .6s cubic-bezier(.2,.9,.3,1.2),translate .15s,box-shadow .15s}
+.st.tip:hover,.st.tip.open{translate:0 -4px;box-shadow:0 8px 0 rgba(46,31,20,.16)}
+.ladder{margin-bottom:6px}
+.course.en .st.s0,.course.en .st.s1,.course.en .st.s2{background:#fff}.course.ar .st.s0,.course.ar .st.s1,.course.ar .st.s2{background:#fff}
+@media (max-width:560px){.ap{grid-template-columns:1fr}.eyebrow{font-size:15px;letter-spacing:0}}
+.ap.head span{display:none}.ap.head p.old,.ap.head p.new{padding:0;font-weight:800}
