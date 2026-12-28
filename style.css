@@ -659,3 +659,33 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .course.en .st.s0,.course.en .st.s1,.course.en .st.s2{background:#fff}.course.ar .st.s0,.course.ar .st.s1,.course.ar .st.s2{background:#fff}
 @media (max-width:560px){.ap{grid-template-columns:1fr}.eyebrow{font-size:15px;letter-spacing:0}}
 .ap.head span{display:none}.ap.head p.old,.ap.head p.new{padding:0;font-weight:800}
+
+/* ---- v14: little ones AND teenagers on the very first screen, each teenager in a cell of their own ---- */
+.comb{width:min(540px,100%);aspect-ratio:540/560}
+.cell{position:absolute;z-index:2}
+.cell::before{content:"";position:absolute;inset:0;clip-path:var(--hex);background:var(--c)}
+.cell .in{position:absolute;inset:0;clip-path:polygon(-10% -30%,110% -30%,110% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%,-10% 0)}
+.cell img{position:absolute;height:auto;max-width:none}
+.cell b{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);white-space:nowrap;font:900 clamp(13px,1.35vw,17px)/1 var(--head);letter-spacing:-.02em;background:#fff;padding:.4em .6em}
+.c-kids{right:0;top:20%;width:57%;aspect-ratio:.866;--c:#FFE08A}
+.c-kids img{width:74%;left:13%;bottom:15%}
+.c-boy,.c-girl{left:0;width:40.500%;aspect-ratio:.866}
+.c-boy{top:1%;--c:#BFE8DB}.c-girl{bottom:1%;--c:#FFCDBB}
+.c-boy img,.c-girl img{width:88%;left:12%;top:8%}
+.comb .greet{right:2%;top:2%;width:36%;height:15%}
+.air{left:6%;top:6%}
+@media (max-width:900px){
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-text{display:contents}
+  .hero-text .eyebrow,.hero-text h1{order:1}
+  .comb{order:2;width:min(400px,92%);margin:14px auto 6px}
+  .hero-text .ctas{order:3;margin-top:14px}.hero-text .lead{order:4;margin-top:22px}.hero-text .chips{order:5}
+}
+.c-boy .in,.c-girl .in{clip-path:polygon(-10% -30%,110% -30%,110% 0,100% 25%,100% 75%,74% 88%,26% 88%,0 75%,0 25%,-10% 0)}
+/* the bees fly in the free corners, so they never cross a face */
+.air{left:0;top:0;width:540px;height:560px}
+.b1{offset-path:path('M300 500C350 430 420 470 470 440S540 480 490 520S400 480 350 530S270 540 300 500')}
+.b2{offset-path:path('M225 60C255 20 285 60 275 110S235 170 225 130S205 90 225 60')}
+.b3{offset-path:path('M380 545C430 500 520 500 515 455S440 500 400 470S330 520 380 545')}
+@media (max-width:900px){.air{transform:scale(.74)}}
+@media (max-width:560px){.air{transform:scale(.59)}}
