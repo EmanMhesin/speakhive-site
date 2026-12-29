@@ -737,3 +737,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .v-play{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(46,31,20,.78);cursor:pointer;display:grid;place-items:center}.v-play::before{content:"";width:14px;height:16px;border:solid #fff;border-width:0 5px;box-sizing:border-box}.v-play.off::before{width:0;height:0;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:4px}
 .v-snd:focus-visible,.v-play:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 @media (max-width:900px){.v-split{grid-template-columns:1fr;gap:36px}.v-film{width:min(320px,86%);margin:0 auto;rotate:none}}
+
+/* main page: two films, and the WhatsApp button in the header comes only after the page has told about the school */
+.top .btn.late{display:none}.top .btn.late.in{display:inline-flex}
+.v-split h2{text-align:left}.v-split .sub{margin-left:0;text-align:left}
+.v-split .perks{grid-template-columns:1fr;gap:22px;margin:28px 0 0}.v-split .perks li{display:flex;gap:20px;align-items:center;padding:0}
+.v-split .perks svg{flex:none;width:76px;height:84px;padding:20px 16px;margin:0}
+.v-split.flip{grid-template-columns:340px minmax(0,1fr)}.v-split.flip .v-film{rotate:-1.5deg}
+.why{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:20px}.why li{display:grid;grid-template-columns:52px 1fr;gap:18px;align-items:start}
+.why .n{width:52px;height:58px;display:grid;place-items:center;clip-path:var(--hex);background:var(--c,#FFE08A);font:900 22px/1 var(--head)}
+.why li:nth-child(2){--c:var(--peach)}.why li:nth-child(3){--c:var(--sky)}.why li:nth-child(4){--c:var(--mint)}
+.why b{font:800 18px/1.25 var(--head);letter-spacing:-.02em;display:block}.why p{margin:5px 0 0;color:var(--muted);font-size:16px;line-height:1.5}
+.why-note{margin:26px 0 0;padding:18px 22px;border-radius:20px;background:#fff;border:2px solid var(--line);font-size:16px;line-height:1.5}
+.src{margin:16px 0 0;font-size:15px;color:var(--muted)}.src summary{cursor:pointer;font-weight:800;color:var(--fg);padding:8px 0}.src a{color:var(--teal);font-weight:700}.src p{margin:6px 0}
+.v-split .mk{white-space:nowrap}
+@media (max-width:900px){
+  .v-split.flip{grid-template-columns:1fr}.v-split.flip .v-film{rotate:none}
+  .sec>.v-split{gap:0}.sec>.v-split>div:not(.v-film){display:contents}.sec>.v-split>div>h2{order:-2;margin-bottom:24px}.sec>.v-split .v-film{order:-1;margin-bottom:30px}
+}

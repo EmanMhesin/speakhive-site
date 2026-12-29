@@ -10,6 +10,13 @@
     els.forEach(function (el) { io.observe(el); });
   } else els.forEach(function (el) { el.classList.add('in'); });
 
+  // the WhatsApp button in the header appears once the reader has come to "how to start"
+  var late = document.querySelector('.btn.late'), how = document.getElementById('how');
+  if (late && how) {
+    var show = function () { if (how.getBoundingClientRect().top < innerHeight * .8) { late.classList.add('in'); removeEventListener('scroll', show); } };
+    addEventListener('scroll', show, { passive: true }); show();
+  }
+
   // hero: greetings take turns in the big hexagon
   var gs = document.querySelectorAll('.greet .g'), gi = 0;
   if (gs.length) {
