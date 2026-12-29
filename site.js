@@ -17,6 +17,19 @@
     addEventListener('scroll', show, { passive: true }); show();
   }
 
+  // one or two lessons a week: the chosen card opens its own explanation below (without scripts both are shown)
+  var picks = document.querySelectorAll('.tbtn');
+  function choose(b) {
+    picks.forEach(function (p) {
+      var on = p === b; p.closest('.pace').classList.toggle('on', on); p.setAttribute('aria-pressed', on);
+      document.getElementById(p.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  picks.forEach(function (b) {
+    b.addEventListener('click', function () { choose(b); if (innerWidth < 900) document.getElementById(b.getAttribute('aria-controls')).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); });
+  });
+  if (picks.length) choose(picks[0]);
+
   // hero: greetings take turns in the big hexagon
   var gs = document.querySelectorAll('.greet .g'), gi = 0;
   if (gs.length) {
