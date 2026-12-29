@@ -729,3 +729,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .v-note{color:var(--muted);margin:0}
 @media (max-width:900px){.v-list{grid-template-columns:1fr;gap:18px}}
 @media (max-width:560px){.v-page{padding-top:30px}.v-card{padding:22px 20px;gap:0 16px}.v-card i{width:62px;height:70px;font-size:24px}.v-card i[lang=ar]{font-size:32px}.v-card h2{font-size:21px}}
+
+/* the film on the vacancies page */
+.v-split{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:64px;align-items:center}.v-split .v-list{grid-template-columns:1fr;gap:18px}
+.v-film{position:relative;border-radius:36px;border:8px solid var(--fg);background:var(--fg);box-shadow:0 10px 0 rgba(46,31,20,.14);overflow:hidden;rotate:1.5deg}.v-film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:28px}
+.v-snd{position:absolute;left:50%;bottom:18px;translate:-50% 0;white-space:nowrap;padding:13px 24px;border:0;border-radius:99px;background:#FFC531;color:#2E1F14;font:800 17px/1.2 var(--head);cursor:pointer;box-shadow:0 4px 0 rgba(46,31,20,.35)}.v-snd.on{background:#fff}
+.v-play{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(46,31,20,.78);cursor:pointer;display:grid;place-items:center}.v-play::before{content:"";width:14px;height:16px;border:solid #fff;border-width:0 5px;box-sizing:border-box}.v-play.off::before{width:0;height:0;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.v-snd:focus-visible,.v-play:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media (max-width:900px){.v-split{grid-template-columns:1fr;gap:36px}.v-film{width:min(320px,86%);margin:0 auto;rotate:none}}
