@@ -40,9 +40,18 @@
     if (!reduce) setInterval(function () { gs[gi].classList.remove('on'); gi = (gi + 1) % gs.length; gs[gi].classList.add('on'); }, 2200);
   }
 
+  // hard grammar: a word (or a sentence) opens its explanation
+  document.querySelectorAll('[data-hard]').forEach(function (c) {
+    var bs = c.querySelectorAll('.hw');
+    bs.forEach(function (b) { b.addEventListener('click', function () {
+      bs.forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+      c.querySelectorAll('[data-p]').forEach(function (p) { p.hidden = p.dataset.p !== b.dataset.x; });
+    }); });
+  });
+
   // real lesson screens: both laptops change slides together; a click on a caption jumps
   document.querySelectorAll('.lv').forEach(function (lv) {
-    var sl = lv.querySelectorAll('.slide'), cp = lv.querySelectorAll('.caps li'), prog = lv.querySelector('.prog i'), cur = 0, STEP = 3800, timer = null;
+    var sl = lv.querySelectorAll('.slide'), cp = lv.querySelectorAll('.caps li'), prog = lv.querySelector('.prog i'), cur = +lv.dataset.start || 0, STEP = 3800, timer = null;
     function show(i) {
       cur = i;
       sl.forEach(function (s, j) { s.classList.toggle('on', j === i); });
