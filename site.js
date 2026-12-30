@@ -19,16 +19,19 @@
 
   // one or two lessons a week: the chosen card opens its own explanation below (without scripts both are shown)
   var picks = document.querySelectorAll('.tbtn');
+  // nothing is chosen at first; a card opens its explanation, a second click closes it
   function choose(b) {
     picks.forEach(function (p) {
-      var on = p === b; p.closest('.pace').classList.toggle('on', on); p.setAttribute('aria-pressed', on);
-      document.getElementById(p.getAttribute('aria-controls')).hidden = !on;
+      var on = p === b; p.closest('.pace').classList.toggle('on', on); p.setAttribute('aria-expanded', on);
+      document.getElementById(p.getAttribute('aria-controls')).classList.toggle('open', on);
     });
   }
   picks.forEach(function (b) {
-    b.addEventListener('click', function () { choose(b); if (innerWidth < 900) document.getElementById(b.getAttribute('aria-controls')).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); });
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-expanded') === 'true') return choose(null);
+      choose(b); document.getElementById(b.getAttribute('aria-controls')).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    });
   });
-  if (picks.length) choose(picks[0]);
 
   // hero: greetings take turns in the big hexagon
   var gs = document.querySelectorAll('.greet .g'), gi = 0;
